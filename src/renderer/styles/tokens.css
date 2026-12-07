@@ -1,0 +1,75 @@
+/*
+  색과 간격은 반드시 이 파일을 거친다. 다른 곳에 색상 값을 직접 쓰지 않는다.
+  퍼플은 강조에만 쓴다. 선택된 메뉴 표시선, 활성 상태, 합계 숫자.
+*/
+
+:root {
+  color-scheme: light;
+
+  --bg: #faf9f5;
+  --bg-raised: #ffffff;
+  --bg-sunken: #f3f1ea;
+  --border: #e5e2d9;
+  --border-strong: #d5d1c4;
+  --text: #33312c;
+  --text-muted: #6b6659;
+  --accent: #6b4fa0;
+  --accent-hover: #5c4389;
+  --accent-bg: #eee9f5;
+  --on-accent: #ffffff;
+  --danger: #a4443a;
+  --danger-bg: #f7ece9;
+  --overlay: rgba(51, 49, 44, 0.34);
+  --shadow-sm: 0 1px 2px rgba(51, 49, 44, 0.07);
+  --shadow-lg: 0 2px 6px rgba(51, 49, 44, 0.07), 0 18px 44px rgba(51, 49, 44, 0.12);
+
+  /* 여백. 경건함은 장식이 아니라 정돈에서 나온다. */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+
+  --radius-sm: 6px;
+  --radius: 10px;
+  --radius-lg: 14px;
+
+  --text-xs: 11.5px;
+  --text-sm: 12.5px;
+  --text-base: 14px;
+  --text-md: 15px;
+  --text-lg: 18px;
+  --text-xl: 24px;
+  --text-2xl: 30px;
+
+  --sidebar-width: 200px;
+  --list-width: 380px;
+
+  --font-sans: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Malgun Gothic', sans-serif;
+  --font-num: 'Pretendard', ui-monospace, 'Segoe UI', sans-serif;
+
+  --ease: 120ms ease-out;
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  --bg: #262624;
+  --bg-raised: #2f2f2c;
+  --bg-sunken: #212120;
+  --border: #3e3d38;
+  --border-strong: #4c4b45;
+  --text: #e8e6de;
+  --text-muted: #a19e93;
+  --accent: #9575cd;
+  --accent-hover: #a68ad8;
+  --accent-bg: #332b45;
+  --on-accent: #1c1826;
+  --danger: #d98b80;
+  --danger-bg: #3b2b28;
+  --overlay: rgba(10, 10, 9, 0.55);
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-lg: 0 2px 6px rgba(0, 0, 0, 0.3), 0 18px 44px rgba(0, 0, 0, 0.42);
+}

@@ -1,0 +1,67 @@
+{
+  "name": "skywarden",
+  "productName": "하늘지기",
+  "version": "1.0.0",
+  "description": "교회 행정 프로그램 — 교적 · 심방 · 재정 관리 (로컬 전용)",
+  "main": "src/main/main.js",
+  "author": "하늘지기",
+  "license": "MIT",
+  "repository": {"type": "git", "url": "git+https://github.com/bonneu4/skywarden.git"},
+  "scripts": {
+    "start": "electron .",
+    "rebuild": "electron-rebuild -f -w better-sqlite3",
+    "postinstall": "electron-builder install-app-deps",
+    "dist": "electron-builder",
+    "dist:win": "electron-builder --win",
+    "dist:mac": "electron-builder --mac",
+    "dist:linux": "electron-builder --linux"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.4.1"
+  },
+  "devDependencies": {
+    "@electron/rebuild": "^4.0.1",
+    "electron": "^38.2.0",
+    "electron-builder": "^26.0.12"
+  },
+  "build": {
+    "appId": "kr.skywarden.app",
+    "productName": "하늘지기",
+    "icon": "build/icon.png",
+    "files": [
+      "src/**/*",
+      "assets/**/*",
+      "resources/**/*",
+      "!**/*.md"
+    ],
+    "fileAssociations": [
+      {
+        "ext": "sky",
+        "name": "하늘지기 데이터 파일",
+        "role": "Editor"
+      }
+    ],
+    "win": {
+      "target": [
+        "nsis"
+      ]
+    },
+    "mac": {
+      "target": [
+        "dmg"
+      ],
+      "category": "public.app-category.productivity"
+    },
+    "linux": {
+      "target": [
+        "AppImage",
+        "deb"
+      ],
+      "category": "Office"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true
+    }
+  }
+}

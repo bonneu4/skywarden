@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ko" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self' file:; script-src 'self' file:; style-src 'self' 'unsafe-inline' file:; font-src 'self' file: data:; img-src 'self' file: data:; connect-src 'none'"
+    />
+    <title>하늘지기</title>
+    <link rel="stylesheet" href="styles/tokens.css" />
+    <link rel="stylesheet" href="styles/base.css" />
+    <link rel="stylesheet" href="styles/layout.css" />
+    <link rel="stylesheet" href="styles/components.css" />
+    <link rel="stylesheet" href="styles/dashboard.css" />
+    <link rel="stylesheet" href="styles/attendance.css" />
+    <link rel="stylesheet" href="styles/receipts.css" />
+    <link rel="stylesheet" href="styles/reports.css" />
+  </head>
+  <body>
+    <div class="app">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="brand-mark">하늘지기</div>
+          <div class="brand-sub" id="church-name">데이터 파일 없음</div>
+        </div>
+        <nav class="nav" id="nav" aria-label="주 메뉴"></nav>
+        <div class="sidebar-foot" id="file-info"></div>
+      </aside>
+
+      <div class="main">
+        <div class="banners" id="banners"></div>
+        <main class="view" id="view"></main>
+      </div>
+    </div>
+
+    <div class="toast-area" id="toasts" aria-live="polite"></div>
+    <div class="modal-root" id="modal-root"></div>
+
+    <script src="js/dom.js"></script>
+    <script src="js/format.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/feedback.js"></script>
+    <script src="js/form.js"></script>
+    <script src="js/splitView.js"></script>
+    <script src="js/views/welcome.js"></script>
+    <script src="js/views/dashboard.js"></script>
+    <script src="js/views/members.js"></script>
+    <script src="js/views/attendance.js"></script>
+    <script src="js/views/finance.js"></script>
+    <script src="js/views/receipts.js"></script>
+    <script src="js/views/reports.js"></script>
+    <script src="js/views/activity.js"></script>
+    <script src="js/views/settingsDashboard.js"></script>
+    <script src="js/views/settingsAttendance.js"></script>
+    <script src="js/views/settingsReceipts.js"></script>
+    <script src="js/views/settings.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>

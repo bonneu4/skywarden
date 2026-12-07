@@ -1,0 +1,219 @@
+/*
+  대시보드. 색과 간격은 tokens.css 변수만 쓴다. 퍼플은 오늘 생일과 가장 최근 회차 표시에만 쓴다.
+*/
+
+.db-content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.db-table td,
+.db-table th {
+  padding: var(--space-2) var(--space-3);
+  vertical-align: middle;
+}
+
+.db-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.db-when {
+  white-space: nowrap;
+}
+
+.db-sub {
+  margin-left: var(--space-2);
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+}
+
+.db-today .db-when span:first-child {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.db-link {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--text);
+  font: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--border-strong);
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+
+.db-link:hover {
+  text-decoration-color: var(--accent);
+}
+
+.db-empty {
+  padding: var(--space-2) 0;
+  font-size: var(--text-sm);
+  color: var(--text-muted);
+}
+
+.db-tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: var(--space-3);
+}
+
+.db-tile {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  padding: var(--space-4);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--bg-raised);
+  color: var(--text);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color var(--ease);
+}
+
+.db-tile:hover {
+  border-color: var(--border-strong);
+}
+
+.db-tile:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.db-tile-label {
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+}
+
+.db-tile-value {
+  font-size: var(--text-xl);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.db-tile-sub {
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.db-section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.db-section-title {
+  font-size: var(--text-md);
+  font-weight: 600;
+}
+
+.db-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-5);
+  align-items: start;
+}
+
+.db-pair > .card {
+  min-width: 0;
+}
+
+.db-bars {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.db-bar-row {
+  display: grid;
+  grid-template-columns: 56px minmax(0, 1fr) 52px;
+  align-items: center;
+  gap: var(--space-3);
+  font-size: var(--text-sm);
+}
+
+.db-bar-label {
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.db-bar {
+  height: 8px;
+  border-radius: 999px;
+  background: var(--bg-sunken);
+  overflow: hidden;
+}
+
+.db-bar-fill {
+  height: 100%;
+  border-radius: inherit;
+  background: var(--border-strong);
+}
+
+.db-bar-row.is-latest .db-bar-fill {
+  background: var(--accent);
+}
+
+.db-bar-value {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.db-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.db-item {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: var(--space-2) 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.db-item:last-child {
+  border-bottom: 0;
+}
+
+.db-item-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.db-item-text {
+  font-size: var(--text-sm);
+  color: var(--text-muted);
+  overflow-wrap: anywhere;
+}
+
+.db-item-meta {
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.db-foot {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: var(--space-3);
+}
+
+@media (max-width: 1100px) {
+  .db-pair {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
